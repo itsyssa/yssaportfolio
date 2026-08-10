@@ -1,0 +1,9 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#0f172a"/>
+  <rect x="60" y="60" width="1080" height="680" rx="30" fill="#111827" stroke="#2dd4bf" stroke-width="3"/>
+  <rect x="180" y="220" width="840" height="260" rx="24" fill="#1f2937"/>
+  <rect x="230" y="280" width="340" height="24" rx="12" fill="#2dd4bf"/>
+  <rect x="230" y="330" width="520" height="20" rx="10" fill="#94a3b8"/>
+  <rect x="230" y="368" width="410" height="20" rx="10" fill="#94a3b8"/>
+  <text x="600" y="590" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" fill="#f8fafc">Certificate Placeholder</text>
+</svg>
